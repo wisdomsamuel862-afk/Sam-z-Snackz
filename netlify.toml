@@ -1,0 +1,6 @@
+# Sam's Snackz is a plain static HTML/CSS/JavaScript site (no framework,
+# no package.json, no build step). Netlify publishes the files as-is,
+# so no build command or Node version is needed.
+[build]
+  # Folder containing index.html and the assets/ directory
+  publish = "sams-snackz"
