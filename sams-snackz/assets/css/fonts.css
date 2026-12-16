@@ -1,0 +1,4 @@
+/* Add licensed Baloo 2 and Nunito WOFF2 files to assets/fonts/ when supplied.
+   The font-family stacks below remain usable without a network dependency. */
+@font-face{font-family:"Baloo 2";src:local("Baloo 2");font-display:swap}
+@font-face{font-family:"Nunito";src:local("Nunito");font-display:swap}

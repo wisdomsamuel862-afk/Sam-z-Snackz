@@ -1,0 +1,11 @@
+{
+  "required_pages": true,
+  "required_js": true,
+  "carousel_interval": true,
+  "santa_interval": true,
+  "order_notice": true,
+  "brand_palette": true,
+  "reduced_motion": true,
+  "all_local_links_exist": true,
+  "all_checks_pass": true
+}

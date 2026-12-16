@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" role="img" aria-labelledby="t">
+<title id="t">Sam's Snackz</title>
+<rect width="420" height="150" rx="28" fill="#3B0E10"/>
+<text x="20" y="76" fill="#FBF4E4" font-family="Georgia,serif" font-size="66" font-weight="bold">Sam's</text>
+<text x="20" y="132" fill="#F27A0D" font-family="Georgia,serif" font-size="62" font-weight="bold">Snackz</text>
+<circle cx="350" cy="52" r="42" fill="#FBF4E4" stroke="#F27A0D" stroke-width="6"/>
+<path d="M330 42q10-14 20 0m12 0q10-14 20 0M330 65q20 22 42 0" fill="none" stroke="#3B0E10" stroke-width="7" stroke-linecap="round"/>
+<path d="M350 66q17-9 26 5q-14 19-26-5" fill="#8A3B42"/>
+</svg>
